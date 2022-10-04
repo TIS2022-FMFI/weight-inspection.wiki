@@ -1,4 +1,4 @@
-Poradové číslo stretnutia: Druhé.
+Poradové číslo stretnutia: 2.
 
 Dátum a čas: 24.09.2022 o 10:00.
 
