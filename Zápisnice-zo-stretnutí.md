@@ -1,0 +1,1 @@
+Tu nájdeš zápisnice zo stretnutí!
