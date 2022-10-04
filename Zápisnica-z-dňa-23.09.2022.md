@@ -1,6 +1,4 @@
-Poradové číslo stretnutia: 
-1.
-
+Poradové číslo stretnutia: 1. /n
 Dátum a čas: 
 23.09.2022 o 14:00.
 
