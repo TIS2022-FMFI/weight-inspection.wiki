@@ -1,7 +1,7 @@
-Poradové číslo stretnutia: 1. /n
+Poradové číslo stretnutia: 
+1.
 Dátum a čas: 
 23.09.2022 o 14:00.
-
 Účastníci: 
 Erik Mihálik, Dominik Šidlo, Martin Letenay, Dmytro Herashchenko.
 
