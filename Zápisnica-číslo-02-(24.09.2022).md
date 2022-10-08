@@ -14,7 +14,7 @@ Výsledky stretnutia:
 2. Hľadanie vhodného času pre stretnutie sa s klientom a následné dohodnutie sa s klientom skrz email.
 3. Naplánovanie nasledujúceho tímového stretnutia (po rozhovore s klientom) na 02.10.2022 o 10:00.
 
-Plán stretnutia:
+Plán nasledujúceho stretnutia (02.10.2022):
 1. Dohodnutie sa na vypracovaní podrobných poznámok zo stretnutia s klientom.
 2. Rozhovor členov tímu o detailoch, ktoré odzneli na stretnutí s klientom.
 3. Dohodnutie na ďalšom postupe ohľadom projektu.
