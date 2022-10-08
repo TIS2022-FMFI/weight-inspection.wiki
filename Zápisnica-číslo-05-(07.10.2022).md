@@ -15,7 +15,7 @@ Výsledky stretnutia:
 
 1. Na našom tímovom stretnutí sme sa dohodli na nasledujúcich krokoch spojených s naším projektom:
 -  Po získaní nahrávky z posledného stretnutia od klienta aktualizujeme podrobné poznámky, z ktorých budeme vychádzať pri vytváraní
-   prvotného zoznamu požiadaviek (Erik Mihálik a Dominik Šidlo). Následne oba nové dokumenty pošleme na kontrolu nášmu klientovi. (Erik Mihálik)
+   prvotného zoznamu požiadaviek (Erik Mihálik a Dominik Šidlo). Následne oba nové dokumenty pošleme na kontrolu nášmu klientovi (Erik Mihálik).
 -  Pri čakaní na spätnú väzbu začneme vytvárať základnú štruktúru katalógu požiadaviek (Martin Letenay).
 -  Následne zohľadníme prípadné pripomienky od klienta a spoločne dorobíme katalóg požiadaviek.
 2. Spoločne sme si prešli to, čo bolo predmetom stretnutia s klientom. Rozobrali sme do detailu každú jednu myšlienku a zamýšľali sa 
