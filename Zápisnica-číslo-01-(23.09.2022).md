@@ -16,7 +16,7 @@ Výsledky stretnutia:
 - manažment práce: Dominik Šidlo, 
 - manažment komunikácie: Erik Mihálik.
 2. Kontaktovanie klienta skrz email za účelom dohodnutia stretnutia.
-3. Naplánovanie nasledujúceho tímového stretnutia za účelom riešenia 1. Domácej úlohy na 24.09.2022 o 10:00.
+3. Naplánovanie nasledujúceho tímového stretnutia za účelom riešenia 1. cvičenia na sobotu (24.09.2022) o 10:00.
 
 Plán nasledujúceho stretnutia (24.09.2022):
 
