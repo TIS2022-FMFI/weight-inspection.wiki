@@ -33,3 +33,9 @@ Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 1. Testovanie vyvíjaného softvéru - Zvažujeme použitie automatického testovania, aby sme to nemuseli robiť po každej malej zmene v kóde manuálne testovanie všetkého. Taktiež sme sa zhodli, že bude najlepšie ku každému kusu kódu urobiť testy, aby sme sa vyvarovali neželaným chybám neskôr v pokročilej fáze projektu.
 2. Novo vznikajúca databáza - Požiadali sme o stretnutie s IT, pretože by sme radi vedeli aké máme možnosti. Či sa pripojíme na už existujúci server, alebo to budeme riešiť skrz "Sqlite".
 3. Výber programovacieho jazyka - Postupne začíname zvažovať, ktorý programovací jazyk by mohol byť pre vyvíjaný softvér a pre nás ako tím najvhodnejší.
+
+Plán nasledujúceho stretnutia (07.10.2022):
+1. Naplánovanie nasledujúcich krokov spojených s naším projektom.
+2. Rozoberanie detailov ohľadom posledného stretnutia s klientom.
+3. Dohodnutie nasledujúceho stretnutia s klientom.
+4. Naplánovanie ďalšieho tímového stretnutia.
