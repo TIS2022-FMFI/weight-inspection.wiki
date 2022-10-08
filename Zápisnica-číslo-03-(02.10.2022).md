@@ -18,3 +18,13 @@ Výsledky stretnutia:
 - ďalej sa zameriame na extrahovanie predbežného zoznamu požiadaviek na základe získaných poznámok,
 - následne začneme vytvárať katalóg požiadaviek (Martin urobí už vopred základnú štruktúru).
 4. Naplánovanie nasledujúceho tímového stretnutia (predbežne) na 04.10.2022 o 20:00.
+
+Plán nasledujúceho stretnutia (04.10.2022):
+
+1. Naplánovanie nasledujúcich krokov spojených s organizáciou na Git-Hub-e.
+2. Rozdelenie podrobnejších povinností medzi jednotlivých členov tímu.
+3. Rozobratie nasledujúcich krokov spojených s naším projektom.
+4. Zoznámenie sa s predbežným návrhom aplikácie od klienta.
+5. Dôkladné zohľadnenie všetkých pripomienok od klienta.
+6. Dohodnutie nasledujúceho stretnutia s klientom.
+7. Naplánovanie ďalšieho tímového stretnutia.
