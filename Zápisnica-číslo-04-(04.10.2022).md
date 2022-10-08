@@ -26,7 +26,7 @@ Výsledky stretnutia:
 4. Oboznámili sme sa s predbežným návrhom vzhľadu aplikácie, ktorý sme dostali od klienta.
 5. Dôkladne sme analyzovali pripomienky od klienta a zároveň ich zohľadnili v "Podrobných poznámkach zo stretnutia".
 6. Zhodli sme sa na najbližšom stretnutí s klientom. Bude to online interview piatok (07.10.2022) medzi 9:00 - 11:00.
-7. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na 08.10.2022 o 10:00.
+7. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na 07.10.2022 o 20:30.
 
 Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 
