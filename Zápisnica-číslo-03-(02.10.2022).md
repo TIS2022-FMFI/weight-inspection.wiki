@@ -17,7 +17,7 @@ Výsledky stretnutia:
 - po vypracovaní podrobných poznámok to pošleme na skorigovanie zadávateľovi a podľa toho ich upravíme,
 - ďalej sa zameriame na extrahovanie predbežného zoznamu požiadaviek na základe získaných poznámok,
 - následne začneme vytvárať katalóg požiadaviek (Martin urobí už vopred základnú štruktúru).
-4. Naplánovanie nasledujúceho tímového stretnutia (predbežne) na 04.10.2022 o 20:00.
+4. Naplánovanie nasledujúceho tímového stretnutia (predbežne) na utorok (04.10.2022) o 20:00.
 
 Plán nasledujúceho stretnutia (04.10.2022):
 
