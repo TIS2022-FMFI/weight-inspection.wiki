@@ -24,7 +24,7 @@ Výsledky stretnutia:
 -  Prečo nie je možné host-ovať vlastnú databázu na ich servery? Myslíme si totiž, že predošlé projekty túto možnosť mali.
 -  Ako budeme riešiť prvotné chybné meranie? Ako bude vypadať presne user interface? Pošle sa notifikácia?
 3. Zhodli sme sa na najbližšom stretnutí s klientom. Bude to online interview piatok (14.10.2022) medzi 9:00 - 11:00.
-4. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na 15.10.2022 o 10:00.
+4. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na sobotu (15.10.2022) o 10:00.
 
 Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 
