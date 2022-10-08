@@ -12,7 +12,7 @@ Plán stretnutia:
 Výsledky stretnutia:
 1. Spoločné vypracovanie 1. tímového cvičenia zameraného na prácu s Git-om a Git-hub-om.
 2. Hľadanie vhodného času pre stretnutie sa s klientom a následné dohodnutie sa s klientom skrz email.
-3. Naplánovanie nasledujúceho tímového stretnutia (po rozhovore s klientom) na 02.10.2022 o 10:00.
+3. Naplánovanie nasledujúceho tímového stretnutia (po rozhovore s klientom) na nedeľu (02.10.2022) o 10:00.
 
 Plán nasledujúceho stretnutia (02.10.2022):
 1. Dohodnutie sa na vypracovaní podrobných poznámok zo stretnutia s klientom.
