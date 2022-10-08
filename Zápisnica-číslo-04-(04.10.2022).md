@@ -19,7 +19,7 @@ Výsledky stretnutia:
 1. Spoločne sme uzavreli 1. issue a zhodli sa na niekoľkých návrhoch na ďalšie možné issues. Zároveň si všetci členovia tímu skontrolovali nadstavenia a zapli upozornenia.
 2. Rozdiskutovali sme si jednotlivé povinnosti a zodpovednosti v rámci našich rolí, ktoré sme si sami vybrali.
 3. Dohodli sme sa na nasledujúcich krokoch týkajúcich sa najbližšej práce na projekte:
-- zapracovanie všetkých pripomienok od klienta do "Podrobných poznámok zo stretnutia",
+- zapracovanie všetkých pripomienok od klienta do "Podrobných poznámok zo stretnutia" (Erik Mihálik),
 - naplánovanie najbližšieho stretnutia s klientom (nájdenie vhodného dňa a času),
 - vytvorenie prvotného zoznamu požiadaviek, ktorý bude založený na poznámkach,
 - vytvorenie základnej štruktúry katalógu požiadaviek (Martin Letenay).
