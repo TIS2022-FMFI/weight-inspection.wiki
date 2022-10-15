@@ -31,3 +31,9 @@ Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 1. Rozprávali sme sa hlbšie o možnosti host-ovania databázy cez SharePoint.
 2. Nakoľko by klient preferoval programovací jazyk Java 1.8, tak sme sa na tom predbežne zhodli.
 3. Členovia tímu sa zhodli, že by bolo rozumné pridať do návrhu aj možnosť, s ktorou by používateľ vedel ísť o krok späť (napr. pri výbere palety).
+
+Plán nasledujúceho stretnutia (15.10.2022):
+1. Riešenie niekoľkých vecí na GitHub-e.
+2. Riešenie niekoľkých vecí okolo katalógu požiadaviek.
+3. Dohodnutie nasledujúceho stretnutia s klientom.
+4. Naplánovanie ďalšieho tímového stretnutia.
