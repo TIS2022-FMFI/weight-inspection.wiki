@@ -29,11 +29,17 @@ Výsledky stretnutia:
    - Dominik Šidlo a Dmytro Herashchenko sú zodpovední za bod 3.
    - Každý člen tímu si však dokument dôkladne prečíta, skontroluje, doplní, ...
 3. Zhodli sme sa na najbližšom stretnutí s klientom. Bude to online interview piatok (21.10.2022) medzi 9:00 - 11:00.
-4. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na sobotu (22.10.2022) o 10:00.
+4. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na sobotu (24.10.2022) o 16:15.
 
 Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 
 1. Začali sme sa trošku rozprávať o návrhu systému, dokumentoch a Issues, ktoré budú spojených s touto časťou projektu. 
 3. Členovia tímu sa zhodli, že by bolo rozumné pridať do návrhu aj možnosť, s ktorou by používateľ vedel ísť o krok späť (napr. pri výbere palety).
 
-Plán nasledujúceho stretnutia (22.10.2022):
+Plán nasledujúceho stretnutia (24.10.2022):
+1. Vysvetlenie všetkých nových Issues na GitHub-e.
+2. Rozdelenie Issues (práce) medzi členov tímu.
+3. Rozobratie a vysvetlenie otázok na klienta.
+4. Vytvorenie GoogleDoc-u s časovým harmonogramom.
+5. Dohodnutie nasledujúceho stretnutia s klientom.
+6. Naplánovanie ďalšieho tímového stretnutia.
