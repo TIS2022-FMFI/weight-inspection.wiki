@@ -50,7 +50,7 @@ Výsledky stretnutia:
 5. Zhodli sme sa na dvoch najbližších stretnutiach s klientom:
 -  Online interview utorok (25.10.2022) o 15:30.
 -  Online interview piatok (28.10.2022) medzi 9:00 - 11:00.
-6. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na sobotu (29.10.2022) o 10:00.
+6. Naplánovali sme nasledujúce tímové stretnutie (predbežne) na sobotu (29.10.2022) o 13:00.
 
 Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 
@@ -60,4 +60,8 @@ Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
    (napr. rovno v Projekte, na ktorom pracujeme).
 
 Plán nasledujúceho stretnutia (29.10.2022):
--  Zatiaľ neuvedené!
+1. Tímová diskusia k dátovému modelu perzistentných údajov (k Issue #9).
+2. Diskutovanie o nejasnostiach a spísanie nových otázok pre klienta.
+3. Otvorená diskusia s prezentáciou o UI Framework-och (k Issue #21).
+4. Naplánovanie nasledujúceho stretnutia s klientom.
+5. Naplánovanie ďalšieho tímového stretnutia.
