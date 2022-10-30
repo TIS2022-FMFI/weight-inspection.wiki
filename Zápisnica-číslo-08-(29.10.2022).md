@@ -27,7 +27,7 @@ a) Pri kontrole modelu (Issue #9) sme narazili na niekoľko nejasností, z ktor�
       “Bolo by dobré mať zoznam obalov ako samostatnú tabuľku, ktorá sa bude vzťahom viazať k iným,  
       aby mohli napríklad pridať iba nový obrázok obalu a nemuseli vypisovať všetky informácie obalu.”
 
-b) Pri rozhovore o databáze a veciach spojených s ňou sme narazili na niekoľko nejasností, z ktorých sme sformulovali nasledujúce otázky:
+b) Pri rozhovore o databáze sme narazili na niekoľko nejasností, z ktorých sme sformulovali nasledujúce otázky:
    - Vieme sa napojiť na server z domu cez SSH? Ako bude vyzerať prostredie servera a aké sú obmedzenia? Aké budeme mať práva?
 3. Dmytro Herashchenko urobil research (k Issue #21) a porozprával nám o možnostiach voľby UI Framework-och. Následne:
 -  Nasledovala otvorená diskusia na danú tému a hlbšie analyzovanie našich možností.
