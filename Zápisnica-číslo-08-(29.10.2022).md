@@ -35,7 +35,7 @@ b) Pri rozhovore o databáze sme narazili na niekoľko nejasností, z ktorých s
 4. Zhodli sme sa na najbližšom stretnutí s klientom:
 -  Online interview piatok (04.11.2022) medzi 9:00 - 11:00.
 5. Naplánovali sme nasledujúce tímové stretnutie:
--  Predbežne na sobotu (05.11.2022) o 10:00.
+-  Predbežne na sobotu (05.11.2022) o 14:00.
 
 Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 
@@ -46,4 +46,8 @@ Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 3. Zhodli sme sa, že bude rozumné zaviesť tzv. LOG formou súboru, v ktorom by boli zaznamenané všetky udalosti spojené s aplikáciou.
 
 Plán nasledujúceho stretnutia (05.11.2022):
--  Zatiaľ neuvedené!
+1. Doladenie detailov a následná kontrola celého dátového modelu (Issue #9).
+2. Diskutovanie a dohodnutie detailov o component diagrame (Issue #13).
+3. Dohodnutie sa na pridelení ďalších úloh medzi členov tímu.
+4. Naplánovanie nasledujúceho stretnutia s klientom.
+5. Naplánovanie ďalšieho tímového stretnutia.
