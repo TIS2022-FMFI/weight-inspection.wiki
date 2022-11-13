@@ -33,7 +33,11 @@ Výsledky stretnutia:
 -  Online interview piatok (11.11.2022) medzi 9:00 - 11:00.
 -  PS: Podľa potreby mávame počas týždňa ešte jedno stretnutie.
 5. Naplánovali sme nasledujúce tímové stretnutie:
--  Predbežne na sobotu (12.11.2022) o 10:00.
+-  Predbežne na sobotu (13.11.2022) o 10:00.
 
-Plán nasledujúceho stretnutia (12.11.2022):
--  Zatiaľ neuvedené!
+Plán nasledujúceho stretnutia (13.11.2022):
+1. Kompletná kontrola celého dátového modelu perzistentných údajov (Issue #09).
+2. Detailné popísanie a rozobratie používateľského rozhrania GUI (Issue #10).
+3. Diskusia o stavovom, sekvenčnom a komponentnom diagrame (Issue #11 a #13).
+4. Rozdelenie úloh (projektových issues) medzi jednotlivých členov tímu.
+5. Naplánovanie nasledujúcich dôležitých stretnutí na najbližší týždeň.
