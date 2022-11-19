@@ -55,5 +55,9 @@ Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 2. Dohodli sme sa, že Erik Mihálik a Martin Letenay budú kvôli ich schopnostiam niesť hlavnú zodpovednosť za dokumentáciu.
 3. Rozprávali sme sa o verzii programovacieho jazyka Java, ktorú budeme využívať v našom Projekte (plus o frameworkoch).
 
-Plán nasledujúceho stretnutia (18.11.2022):
--  Zatiaľ neuvedené!
+Plán nasledujúceho stretnutia (19.11.2022):
+1. Aktualizovanie, doplnenie a úprava tímového dokumentu "Časový harmonogram".
+2. Tímová dohoda o rozdeľovaní budúcej práce ohľadom back end-u a front end-u.
+3. Priblíženie si detailov v jednotlivých Issues, na ktorých zrovna pracujeme.
+4. Každý člen tímu jednoznačne upresnil na čom najbližší týždeň bude pracovať.
+5. Naplánovanie nasledujúcich dôležitých stretnutí na najbližší týždeň.
