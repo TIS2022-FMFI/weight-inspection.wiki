@@ -1,6 +1,6 @@
 Poradové číslo stretnutia: 11.
 
-Dátum a čas: 13.11.2022 o 10:00.
+Dátum a čas: 19.11.2022 o 10:00.
 
 Účastníci: Erik Mihálik, Dominik Šidlo, Martin Letenay, Dmytro Herashchenko.
 
@@ -59,4 +59,7 @@ Na stretnutí sa okrem vyššie uvedeného rozprávalo o nasledovných veciach:
 2. Dohodli sme sa na vytvorení priečinku na GitHub-e pre front end, kde sa bude nachádzať READ ME, ktorý bude slúžiť ako návod na rozbehnutie prostredia.
 
 Plán nasledujúceho stretnutia (26.11.2022):
--  Zatiaľ neuvedené!
+1. Odprezentovanie a vysvetlenie testovacích programov ostatným členom tímu.
+2. Tímova diskusia na otázku riešenia front end-u a back end-u nášho IS.
+3. Každý člen tímu jednoznačne upresnil prácu, na ktorej bude pracovať.
+4. Naplánovanie nasledujúcich dôležitých stretnutí na najbližší týždeň.
