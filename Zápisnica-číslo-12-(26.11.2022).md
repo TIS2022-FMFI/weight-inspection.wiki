@@ -52,7 +52,7 @@ Výsledky stretnutia:
 - Naplánovali sme nasledujúce online stretnutie s cvičiacim: V piatok (02.12.2022) o 19:00.
 - Naplánovali sme nasledujúce online tímové stretnutie: V sobotu (03.12.2022) o 10:00.
 
-Plán nasledujúceho stretnutia (02.12.2022):
+Plán nasledujúceho stretnutia (03.12.2022):
 1. Odprezentovanie a vysvetlenie testovacieho programu ostatným členom tímu.
 2. Diskusia k niektorým issues a oslovenie nášho Cvičiaceho.
 3. Rozplánovanie celkovej implementácie front end-u a back end-u.
