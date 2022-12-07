@@ -25,6 +25,7 @@ Výsledky stretnutia:
    6. Issue #18 - Erik Mihálik osloví nášho Cvičiaceho (sú potrebné detaily).
    7. Issue #20 - Dohodli sme sa, že sa na tom bude pracovať až po implementácií.
    8. Issue #26 - Pre tento moment sa dokončenie odkladá, pretože chceme uprednostniť implementáciu.
+   9. Issue #35 - Dohodli sme sa, že sa to dorieši medzi implementáciou, ktorá má prednosť.
 
 3. Dohodli sme sa, že Dominik Šidlo a Martin Letenay začnú pracovať na back end-e. Po vypracovaní a otestovaní potrebnej časti začne pracovať na front end-e Dmytro Herashchenko, a Erik Mihálik. Zároveň sme sa dohodli, že Dominik Šidlo zaškolí Martina Letenaya a Dmytro Herashchenko zase Erika Mihálika (nakoľko vytvorili testovacie programy, z ktorých budeme vychádzať pri našej implementácií).
 
