@@ -58,4 +58,8 @@ Výsledky stretnutia:
 - Naplánovali sme nasledujúce online tímové stretnutie: V sobotu (10.12.2022) o 10:00.
 
 Plán nasledujúceho stretnutia (10.12.2022):
--  Zatiaľ neuvedené!
+1. Spoločná diskusia o problémov, na ktoré sme narazili pri práci.
+2. Rozhovor o GitHub branches a dohodnutie sa na ukladaní súborov.
+3. Otvorená diskusia na tému implementácie front end-u a back end-u.
+4. Každý člen tímu jednoznačne upresnil prácu, na ktorej bude pracovať.
+5. Naplánovanie nasledujúcich dôležitých stretnutí na najbližší týždeň.
